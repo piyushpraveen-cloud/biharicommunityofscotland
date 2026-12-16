@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bihari Community of Scotland</title>
-<meta name="claude:search" content="Website for a community of people from Bihar and Jharkhand living in Edinburgh and across Scotland. Visitors explore the two states, a festival calendar with live countdown, the four days of Chhath, a thali builder, a Madhubani colouring game, a quiz and a phrasebook. Clean light layout in the style of an online museum, with illustrated festival tiles, a scrolling carousel and maroon accents.">
+<meta name="claude:search" content="Website for a community of people from Bihar and Jharkhand living in Edinburgh and across Scotland. Visitors explore the two states, a festival calendar with live countdown, the four days of Chhath, a thali builder, a Madhubani colouring game, a quiz and a phrasebook. Clean light layout in the style of an online museum, with illustrated festival tiles, a scrolling carousel, team board, events, newcomer guide and an English/Hindi switch.">
 <meta name="description" content="Bihari Community of Scotland: celebrating the festivals, food, art and languages of Bihar and Jharkhand in Edinburgh and across Scotland.">
 <meta property="og:title" content="Bihari Community of Scotland">
 <meta property="og:description" content="Chhath, Holi, Sama Chakeva, litti chokha and Madhubani, celebrated in Scotland.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c8261c'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23f4b400'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#fff;--alt:#f8f9fa;--ink:#202124;--mut:#5f6368;--line:#dadce0;--card:#fff;
 --red:#8a1c2b;--red2:#8a1c2b;--yel:#c8922a;--gold2:#9c6f17;--leaf:#2f6b3f;--blue:#1a73e8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Google Sans",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Google Sans",Roboto,Arial,sans-serif;font-weight:400;line-height:1.15;margin:0 0 .4em;letter-spacing:-.01em}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Google Sans","Noto Sans Devanagari",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Google Sans","Noto Sans Devanagari",Roboto,Arial,sans-serif;font-weight:400;line-height:1.15;margin:0 0 .4em;letter-spacing:-.01em}
 h1{font-size:clamp(36px,5.5vw,56px)}h2{font-size:clamp(28px,3.6vw,36px)}h3{font-size:20px;font-weight:500}
 p{margin:0 0 1em}a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
@@ -182,8 +182,71 @@ dialog::backdrop{background:#202124b3}
 .up .d b{display:block;font-size:26px;font-weight:400;color:var(--red)}
 .up small{color:var(--mut)}
 @media(max-width:860px){.joingrid{grid-template-columns:minmax(0,1fr)}}
+/* about */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 8px}
+.pillar{background:var(--alt);border-radius:12px;padding:20px}
+.pillar b{display:block;font-size:18px;font-weight:500;margin-bottom:4px}
+.pillar span{color:var(--mut);font-size:15px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;margin-top:20px}
+.member{border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+.member .av{width:88px;height:88px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:#fbeef0;color:var(--red);font-size:28px;overflow:hidden}
+.member .av img{width:100%;height:100%;object-fit:cover}
+.member b{display:block;font-weight:500;font-size:17px}
+.member small{color:var(--mut)}
+.member.tba b{color:var(--mut);font-weight:400}
+@media(max-width:700px){.pillars{grid-template-columns:minmax(0,1fr)}}
+/* events */
+.evgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin-top:24px}
+.ev{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ev .thumb{aspect-ratio:16/8;overflow:hidden}.ev .thumb svg{width:100%;height:100%;display:block}
+.ev .in{padding:16px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.ev .dt{color:var(--red);font-weight:500;font-size:14px}
+.ev h3{margin:0;font-size:19px}
+.ev .meta{color:var(--mut);font-size:14px}
+.ev .btn{margin-top:auto;align-self:flex-start}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.gal figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:1;position:relative;background:var(--alt)}
+.gal img,.gal svg{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;color:#fff;font-size:13px;background:linear-gradient(transparent,#000a)}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* guide */
+.guide{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:24px}
+.gcard{border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.gcard h3{font-size:18px;margin:0 0 8px}
+.gcard ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px}
+.gcard li{margin-bottom:6px}
+.gcard a{color:var(--blue)}
+/* volunteer */
+.volgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:24px;align-items:start}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.roles span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;background:#fff}
+.sponsors{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0 20px}
+.sp{border:1px dashed var(--line);border-radius:12px;min-height:96px;display:grid;place-items:center;text-align:center;padding:12px;color:var(--mut);font-size:14px;background:#fff}
+.sp img{max-width:100%;max-height:60px}
+@media(max-width:860px){.volgrid{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.contacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.langbtn{min-height:38px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500;font-size:14px;margin-left:8px}
+.langbtn:hover{background:var(--alt)}
 footer{background:var(--alt);border-top:1px solid var(--line);color:var(--mut);padding:36px 0;font-size:14px}
 footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.swipe{display:none;font-size:13px;color:var(--mut);margin:-4px 0 10px}
+@media(max-width:600px){
+ .foodgrid>div:last-child{order:-1}.plate{max-width:280px}
+ header .wrap{gap:8px}.logo{font-size:15px;gap:8px}.logo svg{width:34px;height:34px}
+ .langbtn{order:2;margin-left:0}#menu{order:3}
+ h1{font-size:34px}.lede{font-size:16px}
+ .board{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.member{padding:14px 10px}.member .av{width:60px;height:60px;font-size:20px}.member b{font-size:15px}
+ .fgrid,.evgrid,.months{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-24px;padding-inline:24px;scroll-padding-inline:24px}
+ .fgrid::-webkit-scrollbar,.evgrid::-webkit-scrollbar,.months::-webkit-scrollbar{display:none}
+ .fcard,.ev{flex:none;width:78vw;scroll-snap-align:start}.months button{flex:none}
+ .guide{grid-template-columns:minmax(0,1fr)}
+ .count b{font-size:28px}.nextbox{padding:14px 18px}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .tile .cap b{font-size:19px}
+ .swipe{display:block}
+}
+*{-webkit-tap-highlight-color:transparent}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bowl{transform:translate(-50%,-50%)}}
 @media(max-width:600px){section{padding:56px 0}}
 </style>
@@ -197,14 +260,15 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
   </a>
   <button id="menu" aria-label="Open menu" aria-expanded="false"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   <nav id="nav"><ul>
-   <li><a href="#states">Bihar &amp; Jharkhand</a></li>
-   <li><a href="#festivals">Festivals</a></li>
-   <li><a href="#chhath">Chhath</a></li>
-   <li><a href="#food">Food</a></li>
-   <li><a href="#art">Art</a></li>
-   <li><a href="#play">Play</a></li>
-   <li><a class="cta" href="#join">Join us</a></li>
+   <li><a href="#about" data-i18n="n_about">About</a></li>
+   <li><a href="#festivals" data-i18n="n_fest">Festivals</a></li>
+   <li><a href="#events" data-i18n="n_events">Events</a></li>
+   <li><a href="#chhath" data-i18n="n_culture">Culture</a></li>
+   <li><a href="#newcomers" data-i18n="n_new">Newcomers</a></li>
+   <li><a href="#volunteer" data-i18n="n_vol">Volunteer</a></li>
+   <li><a class="cta" href="#join" data-i18n="n_join">Join us</a></li>
   </ul></nav>
+  <button class="langbtn" id="lang" aria-label="Switch language">हिन्दी</button>
  </div>
 </header>
 
@@ -212,9 +276,9 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
  <div class="wrap">
   <div class="herohead">
    <div>
-    <span class="kick">Edinburgh &middot; Scotland</span>
-    <h1>Bihar &amp; Jharkhand, celebrated in Scotland</h1>
-    <p class="lede">We are families from Bihar and Jharkhand living in Edinburgh and across Scotland. Together we keep our festivals, food, songs and languages alive, and share them with our Scottish neighbours.</p>
+    <span class="kick" data-i18n="h_kick">Edinburgh &middot; Scotland</span>
+    <h1 data-i18n="h_t">Bihar &amp; Jharkhand, celebrated in Scotland</h1>
+    <p class="lede" data-i18n="h_l">We are families from Bihar and Jharkhand living in Edinburgh and across Scotland. Together we keep our festivals, food, songs and languages alive, and share them with our Scottish neighbours.</p>
    </div>
    <div class="nextbox">
     <p class="next" id="nextname">Next festival</p>
@@ -225,15 +289,29 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
     </div>
    </div>
   </div>
-  <div class="shead"><h2 style="font-size:22px;font-weight:500;margin:0">Coming up next</h2><div class="arrows"><button id="prev" aria-label="Previous">&#8249;</button><button id="nextb" aria-label="Next">&#8250;</button></div></div>
+  <div class="shead"><h2 style="font-size:22px;font-weight:500;margin:0" data-i18n="h_next">Coming up next</h2><div class="arrows"><button id="prev" aria-label="Previous">&#8249;</button><button id="nextb" aria-label="Next">&#8250;</button></div></div>
   <div class="rail" style="margin-top:16px"><div class="track" id="track"></div></div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <span class="kick" data-i18n="a_kick">About us</span><h2 data-i18n="a_t">Our story</h2>
+  <p class="lede" data-i18n="a_l">The Bihari Community of Scotland brings together people from Bihar and Jharkhand who have made Edinburgh and Scotland their home. Far from the ghats of the Ganga, we gather to celebrate our festivals, cook our food, sing our songs and pass our languages and traditions on to our children. Everyone who loves Indian culture is welcome.</p>
+  <div class="pillars">
+   <div class="pillar"><b data-i18n="a_p1">Celebrate</b><span data-i18n="a_p1d">Mark Chhath, Holi, Durga Puja, Diwali and more together, the way we did at home.</span></div>
+   <div class="pillar"><b data-i18n="a_p2">Connect</b><span data-i18n="a_p2d">Support each other, and help new arrivals from Bihar and Jharkhand settle in Scotland.</span></div>
+   <div class="pillar"><b data-i18n="a_p3">Share</b><span data-i18n="a_p3d">Share our culture with our Scottish neighbours and the wider Indian community.</span></div>
+  </div>
+  <h2 style="margin-top:56px;font-size:30px" data-i18n="a_board">Meet the team</h2><p style="color:var(--mut);margin:0" data-i18n="a_board_l">The leadership board of the Bihari Community of Scotland.</p>
+  <div class="board" id="board"></div>
  </div>
 </section>
 
 <section id="states">
  <div class="wrap">
-  <span class="kick">About the region</span><h2>Two states, one heritage</h2>
-  <p class="lede">Bihar and Jharkhand were one state until 15 November 2000. They share festivals like Chhath and Holi, and each has traditions of its own, from the Buddha's Bodh Gaya to the sal forests of the Chotanagpur plateau.</p>
+  <span class="kick" data-i18n="s_kick">About the region</span><h2 data-i18n="s_t">Two states, one heritage</h2>
+  <p class="lede" data-i18n="s_l">Bihar and Jharkhand were one state until 15 November 2000. They share festivals like Chhath and Holi, and each has traditions of its own, from the Buddha's Bodh Gaya to the sal forests of the Chotanagpur plateau.</p>
   <div class="tabs" role="tablist">
    <button class="tab" role="tab" id="t-bihar" aria-selected="true" data-s="bihar">Bihar</button>
    <button class="tab" role="tab" id="t-jh" aria-selected="false" data-s="jharkhand">Jharkhand</button>
@@ -244,15 +322,15 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
 
 <section id="festivals">
  <div class="wrap">
-  <span class="kick">Festival calendar 2027</span><h2>A year of festivals</h2>
-  <p class="lede">Pick a month, or filter by state. Tap a festival to learn when it falls, the story behind it, how it is celebrated and what gets cooked.</p>
+  <span class="kick" data-i18n="f_kick">Festival calendar 2027</span><h2 data-i18n="f_t">A year of festivals</h2>
+  <p class="lede" data-i18n="f_l">Pick a month, or filter by state. Tap a festival to learn when it falls, the story behind it, how it is celebrated and what gets cooked.</p>
   <div class="months" id="months" aria-label="Choose a month"></div>
   <div class="filters" id="filters">
    <button aria-pressed="true" data-f="all">All</button>
    <button aria-pressed="false" data-f="b">Bihar</button>
    <button aria-pressed="false" data-f="j">Jharkhand</button>
   </div>
-  <div class="fgrid" id="fgrid"></div>
+  <p class="swipe">Swipe to see more &rarr;</p><div class="fgrid" id="fgrid"></div>
   <p class="note">Dates are for 2027 from the Indian Hindu calendar (panchang). Festivals follow the moon, so the date moves every year, and dates marked "around" can shift by a day with local custom.</p>
  </div>
 </section>
@@ -262,10 +340,20 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
  <div class="dbody" id="dbody"></div>
 </dialog>
 
+<section id="events">
+ <div class="wrap">
+  <span class="kick" data-i18n="e_kick">Events</span><h2 data-i18n="e_t">Meet us in Edinburgh and Glasgow</h2>
+  <p class="lede" data-i18n="e_l">Puja, music, food and games for the whole family. Come along, and bring a friend.</p>
+  <p class="swipe" style="margin-top:16px">Swipe to see more &rarr;</p><div class="evgrid" id="evgrid"></div>
+  <h3 style="margin-top:48px" data-i18n="e_past">Past events</h3>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
 <section id="chhath">
  <div class="wrap">
-  <span class="kick">Signature festival</span><h2>Chhath: four days of devotion to the sun</h2>
-  <p class="lede">Chhath is the festival closest to every Bihari heart. Devotees, called parvaitin, fast and stand in water to offer arghya to the setting and the rising sun, thanking Surya and Chhathi Maiya for life on earth. Walk through the four days.</p>
+  <span class="kick" data-i18n="c_kick">Signature festival</span><h2 data-i18n="c_t">Chhath: four days of devotion to the sun</h2>
+  <p class="lede" data-i18n="c_l">Chhath is the festival closest to every Bihari heart. Devotees, called parvaitin, fast and stand in water to offer arghya to the setting and the rising sun, thanking Surya and Chhathi Maiya for life on earth. Walk through the four days.</p>
   <div class="days" role="tablist" id="days"></div>
   <div class="dayview">
    <svg id="sunsvg" viewBox="0 0 400 260" aria-hidden="true">
@@ -282,8 +370,8 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
 
 <section id="food">
  <div class="wrap">
-  <span class="kick">Food</span><h2>Build your thali</h2>
-  <p class="lede">From litti chokha cooked over cow-dung cakes to thekua made for Chhath, our food is earthy, wholesome and made to share. Tap up to six dishes to fill your plate.</p>
+  <span class="kick" data-i18n="fo_kick">Food</span><h2 data-i18n="fo_t">Build your thali</h2>
+  <p class="lede" data-i18n="fo_l">From litti chokha cooked over cow-dung cakes to thekua made for Chhath, our food is earthy, wholesome and made to share. Tap up to six dishes to fill your plate.</p>
   <div class="foodgrid">
    <div>
     <div class="dishes" id="dishes"></div>
@@ -299,8 +387,8 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
 
 <section id="art">
  <div class="wrap">
-  <span class="kick">Art and heritage</span><h2>Art, craft and dance</h2>
-  <p class="lede">Women in Mithila painted walls for weddings and festivals for centuries, and the Sohrai and Khovar walls of Hazaribagh are painted with earth colours at harvest. Try colouring a Madhubani fish, a symbol of fertility and good luck.</p>
+  <span class="kick" data-i18n="ar_kick">Art and heritage</span><h2 data-i18n="ar_t">Art, craft and dance</h2>
+  <p class="lede" data-i18n="ar_l">Women in Mithila painted walls for weddings and festivals for centuries, and the Sohrai and Khovar walls of Hazaribagh are painted with earth colours at harvest. Try colouring a Madhubani fish, a symbol of fertility and good luck.</p>
   <div class="artgrid">
    <div class="crafts" id="crafts"></div>
    <div class="paint">
@@ -326,8 +414,8 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
 
 <section id="play">
  <div class="wrap">
-  <span class="kick">Quiz and phrases</span><h2>How well do you know home?</h2>
-  <p class="lede">Ten quick questions on Bihar and Jharkhand, and a few phrases to try at our next gathering.</p>
+  <span class="kick" data-i18n="pl_kick">Quiz and phrases</span><h2 data-i18n="pl_t">How well do you know home?</h2>
+  <p class="lede" data-i18n="pl_l">Ten quick questions on Bihar and Jharkhand, and a few phrases to try at our next gathering.</p>
   <div class="playgrid">
    <div class="panel" id="quiz"></div>
    <div class="panel">
@@ -338,20 +426,48 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
  </div>
 </section>
 
+<section id="newcomers">
+ <div class="wrap">
+  <span class="kick" data-i18n="g_kick">Newcomer guide</span><h2 data-i18n="g_t">New to Scotland? Start here</h2>
+  <p class="lede" data-i18n="g_l">Practical tips from those of us who made the move from Bihar and Jharkhand. Ask in our community group for the latest advice.</p>
+  <div class="guide" id="guide"></div>
+ </div>
+</section>
+
+<section id="volunteer" style="background:var(--alt)">
+ <div class="wrap">
+  <span class="kick" data-i18n="v_kick">Volunteer and sponsor</span><h2 data-i18n="v_t">Help us make every festival happen</h2>
+  <div class="volgrid">
+   <div>
+    <h3 data-i18n="v_h1">Volunteer</h3>
+    <p style="color:var(--mut)" data-i18n="v_p1">Every celebration is run by volunteers. Give an hour or the whole day, whatever you can.</p>
+    <div class="roles" id="roles"></div>
+    <a class="btn solid" href="#join" data-i18n="v_b1">I want to help</a>
+   </div>
+   <div>
+    <h3 data-i18n="v_h2">Sponsor a festival</h3>
+    <p style="color:var(--mut)" data-i18n="v_p2">Local businesses can support our Chhath, Durga Puja and Diwali celebrations and reach families across Scotland's Indian community.</p>
+    <div class="sponsors" id="sponsors"></div>
+    <a class="btn" href="#join" data-i18n="v_b2">Become a sponsor</a>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section id="join">
  <div class="wrap joingrid">
   <div>
-   <span class="kick">Get involved</span><h2>Join the family</h2>
-   <p class="lede">Whether you grew up in Patna, Ranchi, Darbhanga or Dhanbad, or you simply love Indian festivals, you are welcome. Bring your family, bring your recipes, and bring your Scottish friends.</p>
+   <span class="kick" data-i18n="j_kick">Join and contact</span><h2 data-i18n="j_t">Join the family</h2>
+   <p class="lede" data-i18n="j_l">Whether you grew up in Patna, Ranchi, Darbhanga or Dhanbad, or you simply love Indian festivals, you are welcome. Bring your family, bring your recipes, and bring your Scottish friends.</p>
    <div class="steps">
-    <div class="step"><i>1</i><div><b>Get in touch.</b> Message us to join our community group and hear about the next gathering.</div></div>
-    <div class="step"><i>2</i><div><b>Celebrate together.</b> We mark festivals together in Edinburgh, with puja, music, games and home-cooked food.</div></div>
-    <div class="step"><i>3</i><div><b>Lend a hand.</b> Cook, sing, teach the children, or help set up. Every festival is made by volunteers.</div></div>
+    <div class="step"><i>1</i><div data-i18n="j_s1"><b>Get in touch.</b> Join our WhatsApp group or sign up to hear about the next gathering.</div></div>
+    <div class="step"><i>2</i><div data-i18n="j_s2"><b>Celebrate together.</b> We mark festivals together with puja, music, games and home-cooked food.</div></div>
+    <div class="step"><i>3</i><div data-i18n="j_s3"><b>Lend a hand.</b> Cook, sing, teach the children, or help set up. Every festival is made by volunteers.</div></div>
    </div>
-   <a class="btn solid" id="joinbtn" href="#join">Contact details coming soon</a>
+   <div class="contacts" id="contacts"></div>
   </div>
   <div>
-   <h3>Coming up</h3>
+   <h3 data-i18n="j_up">Coming up</h3>
    <div class="upnext" id="upnext"></div>
   </div>
  </div>
@@ -360,15 +476,36 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
 <footer>
  <div class="wrap">
   <div><b style="font-size:17px;color:#202124;font-weight:500">Bihari Community of Scotland</b><br>biharicommunityofscotland.co.uk</div>
-  <div>Jai Chhathi Maiya. Celebrating Bihar and Jharkhand in Scotland.</div>
+  <div><div class="contacts" id="fsocial" style="margin:0 0 8px"></div>Jai Chhathi Maiya. Celebrating Bihar and Jharkhand in Scotland.</div>
  </div>
 </footer>
 
 <script>
 {
-// ===== Settings: put your WhatsApp group link, form link or email here =====
-const JOIN_LINK = "";   // e.g. "https://chat.whatsapp.com/..." or "https://forms.gle/..."
-const JOIN_LABEL = "Message us to join";
+// =====================================================================
+// SETTINGS: fill these in and the site updates itself. Leave "" to hide.
+// =====================================================================
+const CONFIG = {
+ whatsapp: "",   // WhatsApp group invite link, e.g. "https://chat.whatsapp.com/..."
+ signup: "",     // Sign-up form link, e.g. a Google Form "https://forms.gle/..."
+ email: "",      // e.g. "hello@biharicommunityofscotland.co.uk"
+ facebook: "", instagram: "", youtube: "",
+ // Leadership board: add name and (optional) photo path, e.g. photo: "photos/president.jpg"
+ board: [
+  {role: "President", name: "", photo: ""},
+  {role: "Vice President", name: "", photo: ""},
+  {role: "General Secretary", name: "", photo: ""},
+  {role: "Treasurer", name: "", photo: ""},
+  {role: "Cultural Secretary", name: "", photo: ""},
+  {role: "Events Coordinator", name: "", photo: ""}
+ ],
+ // Upcoming events: {title, date: "2027-03-20", time, city, venue, rsvp: "link"}
+ events: [],
+ // Past event photos: {src: "photos/chhath-2026.jpg", caption: "Chhath 2026"}
+ gallery: [],
+ // Sponsors: {name, logo: "photos/logo.png", url}
+ sponsors: []
+};
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -487,7 +624,41 @@ $('track').innerHTML = ord.map(f => `<button class="tile${f.n === 'Chhath Puja' 
 $('track').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) openF(+t.dataset.i); });
 const step = d => $('track').scrollBy({left: d * Math.min(640, $('track').clientWidth * .8), behavior: 'smooth'});
 $('prev').addEventListener('click', () => step(-1)); $('nextb').addEventListener('click', () => step(1));
-if (JOIN_LINK) { const j = $('joinbtn'); j.href = JOIN_LINK; j.textContent = JOIN_LABEL; j.target = '_blank'; j.rel = 'noopener'; }
+
+// ===== Leadership board =====
+const ini = n => n.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+$('board').innerHTML = CONFIG.board.map(m => `<div class="member${m.name ? '' : ' tba'}"><div class="av">${m.photo ? `<img src="${esc(m.photo)}" alt="${esc(m.name)}">` : m.name ? esc(ini(m.name)) : '<svg width="40" height="40" viewBox="0 0 24 24" fill="#c98a93"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7Z"/></svg>'}</div><b>${m.name ? esc(m.name) : 'To be announced'}</b><small>${esc(m.role)}</small></div>`).join('');
+
+// ===== Events =====
+const evs = CONFIG.events.filter(e => parse(e.date) >= new Date(new Date().setHours(0, 0, 0, 0))).sort((a, b) => parse(a.date) - parse(b.date));
+const planned = ['Holi (Phagua)', 'Chhath Puja', 'Durga Puja', 'Diwali'].map(n => F.find(f => f.n === n)).filter(Boolean);
+const fmt = d => parse(d).toLocaleDateString('en-GB', {weekday: 'short', day: 'numeric', month: 'long', year: 'numeric'});
+$('evgrid').innerHTML = evs.length ? evs.map((e, i) => `<div class="ev"><div class="thumb">${art(['holi', 'sun', 'durga', 'diya'][i % 4])}</div><div class="in"><span class="dt">${esc(fmt(e.date))}${e.time ? ' · ' + esc(e.time) : ''}</span><h3>${esc(e.title)}</h3><span class="meta">${esc([e.venue, e.city].filter(Boolean).join(', '))}</span>${e.rsvp ? `<a class="btn solid" href="${esc(e.rsvp)}" target="_blank" rel="noopener">RSVP</a>` : ''}</div></div>`).join('')
+ : planned.map(f => `<div class="ev"><div class="thumb">${art(MOTIF[f.n])}</div><div class="in"><span class="dt">${f.when}</span><h3>${f.n} celebration</h3><span class="meta">Date, venue and RSVP to be announced</span></div></div>`).join('');
+$('gal').innerHTML = CONFIG.gallery.length ? CONFIG.gallery.map(g => `<figure><img src="${esc(g.src)}" alt="${esc(g.caption || '')}" loading="lazy">${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('')
+ : ['sun', 'holi', 'diya', 'durga'].map(m => `<figure>${art(m)}<figcaption>Photos coming soon</figcaption></figure>`).join('');
+
+// ===== Newcomer guide =====
+const GUIDE = [
+ ['First weeks', ['Register with a GP. NHS care in Scotland is free at the point of use, and prescriptions are free.', 'Apply for a National Insurance number if you will work.', 'Open a UK bank account and get a UK SIM early: most services need both.', 'Check your visa and eVisa details at <a href="https://www.gov.uk/browse/visas-immigration" target="_blank" rel="noopener">gov.uk</a>.']],
+ ['Groceries and our ingredients', ['Indian and South Asian grocers in Edinburgh and Glasgow stock atta, chana dal, mustard oil, ajwain, kalonji and chura.', 'Look for sattu as "roasted gram flour" or "chana sattu". It is also easy to buy online.', 'Litti bakes well in an oven at about 200°C or in an air fryer. Roast the aubergine for chokha over a gas flame or under the grill.', 'Ask in our group for the shops members use right now.']],
+ ['Temples and India in Scotland', ['Edinburgh Hindu Mandir and Cultural Centre, St Andrew Place, Leith, EH6 7EG.', 'Hindu Mandir Glasgow, 1 La Belle Place, Glasgow, G3 7LH.', 'Consulate General of India, 17 Rutland Square, Edinburgh, EH1 2BB, for passport, OCI and visa services: <a href="https://www.cgiedinburgh.gov.in" target="_blank" rel="noopener">cgiedinburgh.gov.in</a>.']],
+ ['Weather and winter', ['Winter days are short: in December the sun sets before 4 pm in Edinburgh.', 'Dress in layers and buy a good waterproof jacket. Wind matters more than cold.', 'NHS advice is to consider a vitamin D supplement in autumn and winter.']],
+ ['Getting around', ['Lothian Buses and the tram cover Edinburgh, and the tram runs to the airport.', 'Trains between Edinburgh and Glasgow run often and take about an hour.', 'Under-22s and over-60s living in Scotland can apply for free bus travel.']],
+ ['Families and children', ['Apply for a school place through your local council.', 'Children\'s Hindi, Bhojpuri and Maithili sessions, festival crafts and story times happen at our gatherings.', 'Our members are happy to share advice on nurseries, schools and family life.']]
+];
+$('guide').innerHTML = GUIDE.map(g => `<div class="gcard"><h3>${g[0]}</h3><ul>${g[1].map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+// ===== Volunteer and sponsors =====
+$('roles').innerHTML = ['Chhath ghat setup', 'Cooking prasad and food', 'Puja arrangements', 'Music and cultural programme', 'Children\'s activities', 'Photography', 'Social media', 'Welcome desk'].map(r => `<span>${r}</span>`).join('');
+$('sponsors').innerHTML = CONFIG.sponsors.length ? CONFIG.sponsors.map(sp => `<a class="sp" href="${esc(sp.url || '#volunteer')}" target="_blank" rel="noopener">${sp.logo ? `<img src="${esc(sp.logo)}" alt="${esc(sp.name)}">` : esc(sp.name)}</a>`).join('') : '<div class="sp">Your business here</div><div class="sp">Become our first sponsor</div>';
+
+// ===== Contact =====
+const links = [['whatsapp', 'Join our WhatsApp group', 'solid'], ['signup', 'Sign up', ''], ['email', 'Email us', ''], ['facebook', 'Facebook', ''], ['instagram', 'Instagram', ''], ['youtube', 'YouTube', '']].filter(l => CONFIG[l[0]]);
+const href = k => k === 'email' ? 'mailto:' + CONFIG.email : CONFIG[k];
+$('contacts').innerHTML = links.length ? links.map(l => `<a class="btn ${l[2]}" href="${esc(href(l[0]))}" target="_blank" rel="noopener">${l[1]}${l[0] === 'email' ? ': ' + esc(CONFIG.email) : ''}</a>`).join('') : '<span class="btn solid" style="cursor:default">Contact details coming soon</span>';
+$('fsocial').innerHTML = links.filter(l => ['facebook', 'instagram', 'youtube'].includes(l[0])).map(l => `<a href="${esc(href(l[0]))}" target="_blank" rel="noopener">${l[1]}</a>`).join(' · ');
+
 
 // ===== Chhath days =====
 const DAYS = [
@@ -604,6 +775,20 @@ const PH = [
 ];
 $('phr').innerHTML = PH.map(p => `<button class="ph" aria-expanded="false"><b>${p[0]}</b><small>${p[1]}. Tap to reveal</small><span>${p[2]}</span></button>`).join('');
 $('phr').addEventListener('click', e => { const b = e.target.closest('.ph'); if (b) b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'); });
+// ===== English / Hindi =====
+const HI = {"n_about": "हमारे बारे में", "n_fest": "त्योहार", "n_events": "कार्यक्रम", "n_culture": "संस्कृति", "n_new": "नए लोगों के लिए", "n_vol": "स्वयंसेवा", "n_join": "जुड़ें", "h_kick": "एडिनबर्ग · स्कॉटलैंड", "h_t": "बिहार और झारखंड, स्कॉटलैंड में", "h_l": "हम बिहार और झारखंड के परिवार हैं जो एडिनबर्ग और पूरे स्कॉटलैंड में रहते हैं। मिलकर हम अपने त्योहार, खान-पान, गीत और भाषाएँ जीवित रखते हैं, और उन्हें अपने स्कॉटिश पड़ोसियों के साथ बाँटते हैं।", "h_next": "आने वाले त्योहार", "a_kick": "हमारे बारे में", "a_t": "हमारी कहानी", "a_l": "बिहारी कम्युनिटी ऑफ़ स्कॉटलैंड उन लोगों को जोड़ती है जो बिहार और झारखंड से आकर एडिनबर्ग और स्कॉटलैंड में बस गए हैं। गंगा के घाटों से दूर, हम अपने त्योहार मनाते हैं, अपना खाना बनाते हैं, अपने गीत गाते हैं और अपनी भाषा और परंपराएँ अपने बच्चों तक पहुँचाते हैं। भारतीय संस्कृति से प्रेम करने वाले सभी का स्वागत है।", "a_p1": "उत्सव", "a_p1d": "छठ, होली, दुर्गा पूजा, दिवाली और बहुत कुछ, मिलकर, बिल्कुल घर की तरह।", "a_p2": "जुड़ाव", "a_p2d": "एक-दूसरे का साथ देना, और बिहार-झारखंड से आए नए लोगों को स्कॉटलैंड में बसने में मदद करना।", "a_p3": "साझा करना", "a_p3d": "अपनी संस्कृति को स्कॉटिश पड़ोसियों और भारतीय समुदाय के साथ बाँटना।", "a_board": "हमारी टीम से मिलिए", "a_board_l": "बिहारी कम्युनिटी ऑफ़ स्कॉटलैंड का नेतृत्व मंडल।", "s_kick": "हमारा क्षेत्र", "s_t": "दो राज्य, एक विरासत", "s_l": "15 नवंबर 2000 तक बिहार और झारखंड एक ही राज्य थे। छठ और होली जैसे त्योहार दोनों के साझा हैं, और दोनों की अपनी अलग परंपराएँ भी हैं।", "f_kick": "त्योहार कैलेंडर 2027", "f_t": "साल भर के त्योहार", "f_l": "महीना चुनें या राज्य के अनुसार देखें। किसी त्योहार पर टैप करें और जानें कि वह कब है, उसकी कथा क्या है और उसे कैसे मनाया जाता है। (त्योहारों का विवरण अंग्रेज़ी में है।)", "e_kick": "कार्यक्रम", "e_t": "एडिनबर्ग और ग्लासगो में हमसे मिलिए", "e_l": "पूरे परिवार के लिए पूजा, संगीत, खाना और खेल। आइए, और अपने दोस्तों को भी साथ लाइए।", "e_past": "पिछले कार्यक्रम", "c_kick": "हमारा सबसे बड़ा पर्व", "c_t": "छठ: सूर्य की आराधना के चार दिन", "c_l": "छठ हर बिहारी के दिल के सबसे क़रीब है। व्रती उपवास रखते हैं और पानी में खड़े होकर डूबते और उगते सूर्य को अर्घ्य देते हैं। चारों दिनों के बारे में जानिए।", "fo_kick": "खान-पान", "fo_t": "अपनी थाली सजाइए", "fo_l": "लिट्टी चोखा से लेकर छठ के ठेकुआ तक, हमारा खाना सादा, पौष्टिक और मिल-बाँटकर खाने वाला है। अपनी थाली में छह व्यंजन चुनिए।", "ar_kick": "कला और विरासत", "ar_t": "कला, शिल्प और नृत्य", "ar_l": "मिथिला की महिलाएँ सदियों से शादी और त्योहारों पर दीवारों पर चित्र बनाती आई हैं। एक मधुबनी मछली में रंग भरकर देखिए।", "pl_kick": "क्विज़ और बोली", "pl_t": "घर को कितना जानते हैं?", "pl_l": "बिहार और झारखंड पर दस छोटे सवाल, और कुछ वाक्य जो आप अगली मुलाक़ात में बोल सकें।", "g_kick": "नए लोगों के लिए", "g_t": "स्कॉटलैंड में नए हैं? यहाँ से शुरू करें", "g_l": "बिहार और झारखंड से यहाँ आए हमारे सदस्यों के काम के सुझाव। ताज़ा जानकारी के लिए हमारे ग्रुप में पूछें।", "v_kick": "स्वयंसेवा और प्रायोजन", "v_t": "हर त्योहार को साकार करने में मदद करें", "v_h1": "स्वयंसेवक बनें", "v_p1": "हर आयोजन स्वयंसेवकों से चलता है। एक घंटा दें या पूरा दिन, जितना आप कर सकें।", "v_b1": "मैं मदद करना चाहता/चाहती हूँ", "v_h2": "त्योहार प्रायोजित करें", "v_p2": "स्थानीय व्यवसाय हमारे छठ, दुर्गा पूजा और दिवाली समारोहों में सहयोग कर सकते हैं।", "v_b2": "प्रायोजक बनें", "j_kick": "जुड़ें और संपर्क करें", "j_t": "परिवार से जुड़िए", "j_l": "चाहे आप पटना, राँची, दरभंगा या धनबाद में पले-बढ़े हों, या बस भारतीय त्योहारों से प्यार करते हों, आपका स्वागत है। अपने परिवार, अपने पकवान और अपने स्कॉटिश दोस्तों को साथ लाइए।", "j_s1": "<b>संपर्क करें।</b> अगली मुलाक़ात की जानकारी के लिए हमारे व्हाट्सऐप ग्रुप से जुड़ें या साइन अप करें।", "j_s2": "<b>साथ मनाएँ।</b> हम पूजा, संगीत, खेल और घर के बने खाने के साथ त्योहार मनाते हैं।", "j_s3": "<b>हाथ बँटाएँ।</b> खाना बनाइए, गाइए, बच्चों को सिखाइए या तैयारी में मदद कीजिए।", "j_up": "आने वाले त्योहार"};
+const EN = {};
+document.querySelectorAll('[data-i18n]').forEach(e => EN[e.dataset.i18n] = e.innerHTML);
+function setLang(l) {
+ document.documentElement.lang = l;
+ document.querySelectorAll('[data-i18n]').forEach(e => { const k = e.dataset.i18n; e.innerHTML = (l === 'hi' && HI[k]) || EN[k]; });
+ $('lang').textContent = l === 'hi' ? 'English' : 'हिन्दी';
+ try { localStorage.setItem('lang', l); } catch (e) {}
+}
+$('lang').addEventListener('click', () => setLang(document.documentElement.lang === 'hi' ? 'en' : 'hi'));
+let saved = 'en'; try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+if (saved === 'hi') setLang('hi');
+
 }
 </script>
 </body>
