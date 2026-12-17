@@ -116,6 +116,7 @@ dialog::backdrop{background:#202124b3}
 .dbody ol{padding-left:20px;margin:0}.dbody li{margin-bottom:4px}
 .x{float:right;width:40px;height:40px;border-radius:50%;border:0;background:#ffffffd9;color:var(--ink);font-size:22px;position:relative;z-index:3;margin-top:-100px}
 /* chhath */
+.cdays{display:grid;gap:10px}.cday{border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;padding:12px 14px;font-size:15px}.cday small{color:var(--mut)}.cday b{display:block;font-weight:500;margin:2px 0}.cday span{color:var(--mut)}
 .days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 24px}
 .day{border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--mut);padding:16px 18px;text-align:left;min-height:100px;font-size:14px}
 .day:hover{background:var(--alt)}
@@ -263,7 +264,7 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
    <li><a href="#about" data-i18n="n_about">About</a></li>
    <li><a href="#festivals" data-i18n="n_fest">Festivals</a></li>
    <li><a href="#events" data-i18n="n_events">Events</a></li>
-   <li><a href="#chhath" data-i18n="n_culture">Culture</a></li>
+   <li><a href="#food" data-i18n="n_culture">Culture</a></li>
    <li><a href="#newcomers" data-i18n="n_new">Newcomers</a></li>
    <li><a href="#volunteer" data-i18n="n_vol">Volunteer</a></li>
    <li><a class="cta" href="#join" data-i18n="n_join">Join us</a></li>
@@ -347,24 +348,6 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
   <p class="swipe" style="margin-top:16px">Swipe to see more &rarr;</p><div class="evgrid" id="evgrid"></div>
   <h3 style="margin-top:48px" data-i18n="e_past">Past events</h3>
   <div class="gal" id="gal"></div>
- </div>
-</section>
-
-<section id="chhath">
- <div class="wrap">
-  <span class="kick" data-i18n="c_kick">Signature festival</span><h2 data-i18n="c_t">Chhath: four days of devotion to the sun</h2>
-  <p class="lede" data-i18n="c_l">Chhath is the festival closest to every Bihari heart. Devotees, called parvaitin, fast and stand in water to offer arghya to the setting and the rising sun, thanking Surya and Chhathi Maiya for life on earth. Walk through the four days.</p>
-  <div class="days" role="tablist" id="days"></div>
-  <div class="dayview">
-   <svg id="sunsvg" viewBox="0 0 400 260" aria-hidden="true">
-    <rect width="400" height="260" id="dsky" fill="#f48a1c"/>
-    <circle id="dsun" cx="200" cy="150" r="46" fill="#ffd34d"/>
-    <rect y="170" width="400" height="90" fill="#1a1240"/>
-    <g fill="#ffd34d" opacity=".7"><rect x="160" y="182" width="80" height="5" rx="2"/><rect x="174" y="198" width="52" height="4" rx="2"/></g>
-    <g fill="#0f0a26"><path d="M90 250 C92 214 96 196 104 186 L118 186 C126 196 130 214 132 250Z"/><circle cx="111" cy="174" r="11"/><path d="M80 166 Q111 182 142 166 Q140 158 111 160 Q82 158 80 166Z" fill="#b8862b"/></g>
-   </svg>
-   <div id="dayinfo" aria-live="polite"></div>
-  </div>
  </div>
 </section>
 
@@ -576,7 +559,7 @@ const F = [
  {n:'Jitiya (Jivitputrika)',st:'bj',date:'2027-09-22',approx:true,when:'around 22 September 2027',s:'Mothers keep a strict nirjala fast for the long life and wellbeing of their children.',story:'The fast honours Jimutavahana, a prince who gave himself up to save a mother\'s son from Garuda.',how:['Nahay Khay the day before, with marua roti and fish in many families','Full day and night fast without water','Puja with the Jimutavahana story','Fast broken next morning'],food:'Marua (finger millet) roti, noni saag, fish (before the fast), jhingni',uk:'Mothers can join a shared puja and story time.'},
  {n:'Durga Puja',st:'bj',date:'2027-10-07',when:'Navratri from 30 Sept; Ashtami 7 Oct, Vijaya Dashami 9 Oct 2027',s:'Big pandals, Ma Durga\'s idols and evening melas across Bihar and Jharkhand.',story:'Goddess Durga defeats the buffalo demon Mahishasura, the victory of good over evil. The last days are the most festive.',how:['Kalash sthapana on day one of Navratri','Pandal hopping and melas from Saptami','Kanya puja on Ashtami or Navami','Visarjan and Ravan dahan on Vijaya Dashami'],food:'Fruits and satvik food while fasting, then jalebi and chaat at the mela',uk:'Join the Durga Puja celebrations across Edinburgh and Scotland with us.'},
  {n:'Diwali',st:'bj',date:'2027-10-29',when:'29 October 2027',s:'Festival of lights with Lakshmi and Ganesh puja, diyas and sweets.',story:'Lamps welcome Lakshmi and remember Ram\'s return to Ayodhya. In Mithila, young people light hukka-pati (jute torches) to guide the ancestors.',how:['Clean and decorate the home with rangoli','Lakshmi and Ganesh puja at dusk','Light diyas everywhere','Hukka-pati in Mithila families'],food:'Kheer, puri, sweets from the halwai',uk:'Our Diwali evening has diyas, puja, a potluck and fireworks if the weather allows.'},
- {n:'Chhath Puja',st:'bj',date:'2027-11-04',when:'2 to 5 November 2027 (evening arghya 4 Nov)',s:'The biggest festival of Bihar. Four days of fasting and offerings to the setting and rising sun.',story:'Chhath thanks Surya, the sun god, and Chhathi Maiya for life, health and family. It is one of the few festivals that worships the setting sun as well as the rising one.',how:['Day 1, Nahay Khay: holy bath and a pure meal of kaddu-bhaat','Day 2, Kharna: day-long fast, broken with rasiao-kheer and roti','Day 3, Sandhya Arghya: offerings to the setting sun, standing in water','Day 4, Usha Arghya: offerings to the rising sun, then the fast ends'],food:'Thekua, kasar, sugarcane, coconut, banana, rasiao-kheer',uk:'Our Chhath ghat in Scotland needs a clean, safe stretch of water and lots of volunteers in warm coats.'},
+ {n:'Chhath Puja',st:'bj',date:'2027-11-04',when:'2 to 5 November 2027 (evening arghya 4 Nov)',s:'The biggest festival of Bihar. Four days of fasting and offerings to the setting and rising sun. Tap to walk through the four days.',story:'Chhath thanks Surya, the sun god, and Chhathi Maiya for life, health and family. It is one of the few festivals that worships the setting sun as well as the rising one.',how:['Day 1, Nahay Khay: holy bath and a pure meal of kaddu-bhaat','Day 2, Kharna: day-long fast, broken with rasiao-kheer and roti','Day 3, Sandhya Arghya: offerings to the setting sun, standing in water','Day 4, Usha Arghya: offerings to the rising sun, then the fast ends'],food:'Thekua, kasar, sugarcane, coconut, banana, rasiao-kheer',uk:'Our Chhath ghat in Scotland needs a clean, safe stretch of water and lots of volunteers in warm coats.'},
 ];
 const tagOf = st => `<span class="tag">${st === 'j' ? 'Jharkhand' : st === 'b' ? 'Bihar' : 'Bihar &amp; Jharkhand'}</span>`;
 let curMon = -1, curF = 'all';
@@ -597,7 +580,7 @@ function openF(i) {
  const f = F[i];
  $('dhead').querySelector('svg')?.remove(); $('dhead').insertAdjacentHTML('afterbegin', art(MOTIF[f.n])); $('dwhen').innerHTML = `<b>${f.when}</b>`;
  $('dtitle').textContent = f.n;
- $('dbody').innerHTML = `<p>${f.story}</p><h4>How it is celebrated</h4><ol>${f.how.map(h => `<li>${h}</li>`).join('')}</ol><h4>On the plate</h4><p>${f.food}</p><h4>In Scotland</h4><p>${f.uk}</p>`;
+ $('dbody').innerHTML = `<p>${f.story}</p><h4>How it is celebrated</h4>${f.n === 'Chhath Puja' ? `<div class="cdays">${DAYS.map(d => `<div class="cday"><small>${d.d}</small><b>${d.n}: ${d.t}</b><span>${d.p}</span></div>`).join('')}</div>` : `<ol>${f.how.map(h => `<li>${h}</li>`).join('')}</ol>`}<h4>On the plate</h4><p>${f.food}</p><h4>In Scotland</h4><p>${f.uk}</p>`;
  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
 }
 $('fgrid').addEventListener('click', e => { const c = e.target.closest('.fcard'); if (c) openF(+c.dataset.i); });
@@ -665,15 +648,7 @@ const DAYS = [
  {n:'Sandhya Arghya',d:'Day 3',sky:"#6b2a3e",sy:158,t:'Offer to the setting sun',p:'Thekua, fruits and sugarcane are arranged in bamboo soop and daura. The family walks to the ghat, singing Chhath geet, and the parvaitin stands in the water to offer arghya to the setting sun.'},
  {n:'Usha Arghya',d:'Day 4',sky:"#2a2045",sy:150,t:'Greet the rising sun',p:'Before dawn everyone returns to the ghat. Arghya is offered to the rising sun, the fast is broken with prasad, and thekua is shared with all neighbours and friends.'}
 ];
-function showDay(i) {
- const d = DAYS[i];
- document.querySelectorAll('.day').forEach((b, k) => b.setAttribute('aria-selected', k === i));
- $('dsky').setAttribute('fill', d.sky); $('dsun').setAttribute('cy', d.sy);
- $('dayinfo').innerHTML = `<h3>${d.n}: ${d.t}</h3><p>${d.p}</p>`;
-}
-$('days').innerHTML = DAYS.map((d, i) => `<button class="day" role="tab" data-i="${i}"><small>${d.d}</small><b>${d.n}</b>${d.t}</button>`).join('');
-$('days').addEventListener('click', e => { const b = e.target.closest('.day'); if (b) showDay(+b.dataset.i); });
-showDay(2);
+
 
 // ===== Thali =====
 const DISH = [
