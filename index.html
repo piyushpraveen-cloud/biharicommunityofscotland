@@ -267,7 +267,6 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
    <li><a href="#food" data-i18n="n_culture">Culture</a></li>
    <li><a href="#newcomers" data-i18n="n_new">Newcomers</a></li>
    <li><a href="#volunteer" data-i18n="n_vol">Volunteer</a></li>
-   <li><a class="cta" href="#join" data-i18n="n_join">Join us</a></li>
   </ul></nav>
   <button class="langbtn" id="lang" aria-label="Switch language">हिन्दी</button>
  </div>
@@ -425,13 +424,13 @@ footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;
     <h3 data-i18n="v_h1">Volunteer</h3>
     <p style="color:var(--mut)" data-i18n="v_p1">Every celebration is run by volunteers. Give an hour or the whole day, whatever you can.</p>
     <div class="roles" id="roles"></div>
-    <a class="btn solid" href="#join" data-i18n="v_b1">I want to help</a>
+    <a class="btn solid ctab" href="#" data-i18n="v_b1" hidden>I want to help</a>
    </div>
    <div>
     <h3 data-i18n="v_h2">Sponsor a festival</h3>
     <p style="color:var(--mut)" data-i18n="v_p2">Local businesses can support our Chhath, Durga Puja and Diwali celebrations and reach families across Scotland's Indian community.</p>
     <div class="sponsors" id="sponsors"></div>
-    <a class="btn" href="#join" data-i18n="v_b2">Become a sponsor</a>
+    <a class="btn ctab" href="#" data-i18n="v_b2" hidden>Become a sponsor</a>
    </div>
   </div>
  </div>
@@ -637,7 +636,8 @@ $('sponsors').innerHTML = CONFIG.sponsors.length ? CONFIG.sponsors.map(sp => `<a
 // ===== Contact =====
 const links = [['whatsapp', 'Join our WhatsApp group', 'solid'], ['signup', 'Sign up', ''], ['email', 'Email us', ''], ['facebook', 'Facebook', ''], ['instagram', 'Instagram', ''], ['youtube', 'YouTube', '']].filter(l => CONFIG[l[0]]);
 const href = k => k === 'email' ? 'mailto:' + CONFIG.email : CONFIG[k];
-$('contacts').innerHTML = links.length ? links.map(l => `<a class="btn ${l[2]}" href="${esc(href(l[0]))}" target="_blank" rel="noopener">${l[1]}${l[0] === 'email' ? ': ' + esc(CONFIG.email) : ''}</a>`).join('') : '<span class="btn solid" style="cursor:default">Contact details coming soon</span>';
+$('contacts').innerHTML = links.length ? links.map(l => `<a class="btn ${l[2]}" href="${esc(href(l[0]))}" target="_blank" rel="noopener">${l[1]}${l[0] === 'email' ? ': ' + esc(CONFIG.email) : ''}</a>`).join('') : '';
+const primary = links[0]; document.querySelectorAll('.ctab').forEach(a => { if (primary) { a.href = href(primary[0]); a.target = '_blank'; a.rel = 'noopener'; a.hidden = false; } });
 $('fsocial').innerHTML = links.filter(l => ['facebook', 'instagram', 'youtube'].includes(l[0])).map(l => `<a href="${esc(href(l[0]))}" target="_blank" rel="noopener">${l[1]}</a>`).join(' · ');
 
 
